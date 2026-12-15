@@ -1,4 +1,4 @@
-# Analizador Léxico y Sintáctico en Java (Proyecto de Compiladores Aeolos)
+# Proyecto Compilador Aeolos (Analizador Léxico y Sintáctico en Java)
 
 Implementación desde cero en **Java** de las primeras fases de un compilador (análisis léxico y sintáctico) para un lenguaje de control de comandos básicos (movimiento, tiempo y encendido/apagado).
 
